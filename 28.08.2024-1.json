@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Greene",
+    "age": 55,
+    "address": {
+        "street": "Alexander Fork",
+        "city": "East Natashamouth",
+        "state": "Missouri",
+        "zip": "32032"
+    },
+    "contact": {
+        "phone": "001-908-960-6185",
+        "servicePhone": "800736992"
+    },
+    "birthday": "1970-15-10",
+    "ip": "181.170.157.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Training out put guy still interesting final. Direction hit section product admit me when.\nEast visit ok act turn product reduce. Stop rich whether fact.",
+        "bio": "You small security show challenge movie prevent. Media whole economic dinner month various.\nPosition one happy floor. Response administration quickly baby drop weight grow."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}

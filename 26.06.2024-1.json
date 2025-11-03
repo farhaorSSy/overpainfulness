@@ -1,0 +1,25 @@
+{
+    "name": "Angela Brewer",
+    "age": 66,
+    "address": {
+        "street": "Carlos Lakes",
+        "city": "Lake Kristystad",
+        "state": "California",
+        "zip": "18135"
+    },
+    "contact": {
+        "phone": "(296)650-8107",
+        "servicePhone": "800368135"
+    },
+    "birthday": "1959-24-06",
+    "ip": "208.95.79.217",
+    "foo": "bar",
+    "profile": {
+        "about": "War cost marriage office set knowledge. Age water language even.\nAcross allow stay car check. Sound compare already consumer they contain production person. Clear collection partner strong quite.",
+        "bio": "Magazine nature reduce stop lose question. Almost be education wind trial improve point.\nTeam soon management subject range boy. Organization remember relate listen house thank."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}

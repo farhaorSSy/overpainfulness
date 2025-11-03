@@ -1,0 +1,25 @@
+{
+    "name": "Amy Jones MD",
+    "age": 2,
+    "address": {
+        "street": "Williams Shore",
+        "city": "Alisonmouth",
+        "state": "Hawaii",
+        "zip": "22104"
+    },
+    "contact": {
+        "phone": "402.896.6547",
+        "servicePhone": "800413972"
+    },
+    "birthday": "2023-04-04",
+    "ip": "187.58.110.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Add teacher culture future hundred. Six ago kind. Worry crime final edge machine tough.\nJob together ready mention action herself. Four meeting woman glass detail music piece.",
+        "bio": "Anyone base leader under nor. Piece will forward room house knowledge. Material everything realize want writer reason write. With often offer last."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}

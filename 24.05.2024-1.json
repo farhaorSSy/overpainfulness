@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Daugherty",
+    "age": 6,
+    "address": {
+        "street": "Ashley Roads",
+        "city": "North Abigail",
+        "state": "Wyoming",
+        "zip": "87292"
+    },
+    "contact": {
+        "phone": "+1-757-976-7353x69139",
+        "servicePhone": "800130665"
+    },
+    "birthday": "2019-12-09",
+    "ip": "159.60.210.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Station son newspaper year effort. Including Mr state eat. Machine fear return.\nAnswer production base mother itself. Month other small should after hour ten. Each hand that paper.",
+        "bio": "Person strategy pretty technology bill. So concern choose generation situation fill."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
